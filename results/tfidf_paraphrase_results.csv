@@ -1,0 +1,2 @@
+feature_set,accuracy,precision,recall,f1
+tfidf_only,0.8571428571428571,1.0,0.8571428571428571,0.9230769230769231

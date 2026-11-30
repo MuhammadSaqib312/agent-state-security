@@ -1,0 +1,4 @@
+feature_set,accuracy_mean,accuracy_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std
+metadata_only,0.792,0.01661324772583612,0.8111403369663238,0.01471817903909471,0.7619999999999999,0.04354308211415448,0.7849889298050593,0.021772304346154542
+content_only,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+metadata_plus_content,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0

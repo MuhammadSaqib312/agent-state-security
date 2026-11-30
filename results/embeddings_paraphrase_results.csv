@@ -1,0 +1,2 @@
+feature_set,accuracy,precision,recall,f1
+embeddings_only,1.0,1.0,1.0,1.0

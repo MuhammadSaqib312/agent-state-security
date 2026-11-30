@@ -1,0 +1,6 @@
+,accuracy,accuracy,precision,precision,recall,recall,f1,f1
+,mean,std,mean,std,mean,std,mean,std
+feature_set,,,,,,,,
+content_only,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
+metadata_only,0.802,0.023,0.849,0.03,0.766,0.03,0.804,0.023
+metadata_plus_content,1.0,0.0,1.0,0.0,1.0,0.0,1.0,0.0
